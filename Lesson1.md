@@ -4,7 +4,7 @@
 ---
 #### 1.プロジェクトの作成
 1. 「Welcome to Android Studio」の「Start a new Android Studio project」※Windowsの場合はFile->New->New project   
-![](wiki_image/lesson1/l1100.png)
+![](lesson1/l1100.png)
 
 1. 「Application name」に「Android_Lesson」  
 ![](wiki_image/lesson1/l1200.png)
