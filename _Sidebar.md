@@ -1,5 +1,5 @@
-[Home](Home.md)  
+[Home](Home)  
 
-[Lesson1](Lesson1.md)  
+[Lesson1](Lesson1)  
 
-[Lesson1](Lesson1.md)
+[Lesson1](Lesson2)
