@@ -7,7 +7,7 @@
 ![](lesson1/l1100.png)
 
 1. 「Application name」に「Android_Lesson」  
-![](wiki_image/lesson1/l1200.png)
+![](wiki/wiki_image/lesson1/l1200.png)
 
 1. 「Next」  
 ![](wiki_image/lesson1/l1300.png)
