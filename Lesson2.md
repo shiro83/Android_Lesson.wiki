@@ -6,32 +6,32 @@
 ---
 #### 1.新しいActivityを追加する
 1. MainActivityのパッケージを選択し、右クリック（副ボタン）、New->packege
-![](/wiki_image/Lesson2/l0100.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l0100.png)
 
 1. 「Lesson2」と入力
-![](/wiki_image/Lesson2/l0200.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l0200.png)
 
 1. Lesson2パッケージを選択し、右クリック（副ボタン）、New->Activity->EmptyActivity
-![](/wiki_image/Lesson2/l0300.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l0300.png)
 
 1. 「Activity Name」に「Lesson2Activity」と入力
-![](/wiki_image/Lesson2/l0400.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l0400.png)
 
 1. manifestフォルダの「AndroidManifest.xml」を開き、`<activity android:name=".Lesson2.Lesson2Activity"></activity>`が追加されていることを確認
-![](/wiki_image/Lesson2/l0500.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l0500.png)
 
 1. res->layout->activity_lesson2.xmlを開いて、Widgets->Plan TextViewを選択し、画面の真ん中くらいをクリック
-![](/wiki_image/Lesson2/l0600.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l0600.png)
 
 1. 「Componet Tree」のtextViewを選択し、「Properties」に設定する  
 ```plan
 text:「Lesson2」
 textSize:「72」
 ```  
-![](/wiki_image/Lesson2/l0700.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l0700.png)
 
 1. 「Text」タブでxmlを確認してみよう  
-![](/wiki_image/Lesson2/l0800.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l0800.png)
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -57,17 +57,17 @@ textSize:「72」
 ---
 #### 2. MainActivityから遷移できるようにする
 1. res->layout->activity_main.xmlを開いて、Widgets->Buttonを選択し、画面の真ん中くらいをクリック
-![](/wiki_image/Lesson2/l0900.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l0900.png)
 
 1. 追加したボタンをダブルクリックし設定
 ```plan
 text:「Lesson2」
 id:「mv_l2_btn」
 ```  
-![](/wiki_image/Lesson2/l1000.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l1000.png)
 
 1. 「Text」タブでxmlを確認してみよう  
-![](/wiki_image/Lesson2/l1200.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l1200.png)
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -92,7 +92,7 @@ id:「mv_l2_btn」
 ```  
 
 1. MainActivity.javaにボタンに設定したonClickに対応したメソッドを作成し、Lesson2Activityに遷移出来るようにする。
-![](/wiki_image/Lesson2/l1300.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l1300.png)  
 
 ```java
 // 追加する
@@ -104,11 +104,11 @@ public void mvL2btn(View v){
 ---
 #### 3.エミュレータで確認
 1. 「▶︎」で実行　※エミュレータを閉じた場合は起動から
-![](/wiki_image/Lesson2/l1301.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l1301.png)  
 
 1. Congratulations！  
-![](/wiki_image/Lesson2/l1400.png)  
-![](/wiki_image/Lesson2/l1500.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l1400.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l1500.png)  
 
 ---
 #### ソース
