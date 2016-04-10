@@ -1,4 +1,7 @@
-### エミュレータにHello Worldを表示させよう。
+### エミュレータに「Hello World」を表示させよう。  
+1. 新規のプロジェクトを作る  
+1. エミュレータを作る  
+1. エミュレータで「Hello World」表示する  
 
 ---
 #### 1.プロジェクトの作成
@@ -52,6 +55,8 @@
 1. 「Finish」
 ![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson1/l2500.png)
 
+---
+#### 3.エミュレータで「Hello World」表示する
 1. 「▶︎」
 ![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson1/l2600.png)
 
