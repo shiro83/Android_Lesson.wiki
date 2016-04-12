@@ -3,9 +3,22 @@
 1. MainActivityから遷移できるようにする
 1. エミュレータで確認
 
+### ポイント
+* #### Activity(アクティビティ)
+Androidアプリの画面、ボタンや画像などのオブジェクト（View）を持つコンポーネント。  
+Androidの基本要素であり、ライフサイクルなど重要なポイントはあるが、今回は`onCreate`メソッドで処理が開始されるということを理解していれば良い。
+
+* #### Intent(インテント)
+コンポーネント間のメッセージのやり取りをする機能、「ActivityからActivityに遷移する」機能だと思っておけばよい。
+
+* #### onClickイベント
+イベント（ボタンが押されたなど）などを検知して処理を行うコールバック関数。
+今回は一番簡易なやり方でやる。
+>コールバック関数とは、ある関数の中でコールバックしてもらう関数をあらかじめ教えておき、呼び出されるのを待つことである。
+
 ---
 #### 1.新しいActivityを追加する
-1. MainActivityのパッケージを選択し、右クリック（副ボタン）、New->packege
+1. MainActivityがあるパッケージを選択し、右クリック（副ボタン）、New->packege
 ![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l0100.png)
 
 1. 「Lesson2」と入力
@@ -60,11 +73,12 @@ textSize:「72」
 ![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l0900.png)
 
 1. 追加したボタンをダブルクリックし設定
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l1000.png)
+
 ```plan
 text:「Lesson2」
 id:「mv_l2_btn」
 ```  
-![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l1000.png)
 
 1. 「Text」タブでxmlを確認してみよう  
 ![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson2/l1200.png)
@@ -233,3 +247,5 @@ activity_lesson2.xml
         android:textSize="72dp" />
 </RelativeLayout>
 ```
+
+### 解説（予定）
