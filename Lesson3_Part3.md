@@ -109,4 +109,4 @@ public void mvMakeInnerBtn(View v){
 ![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part3/l0800.png)  
 ![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part3/l0900.png)  
 
-#### [Lesson3_Part3へ](Lesson3_Part3)
+#### [Lesson3_Part4へ](Lesson3_Part4)

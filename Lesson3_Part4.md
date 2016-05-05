@@ -37,8 +37,7 @@ text:「VariableListener」
 </RelativeLayout>
 ```
 
-1. VariableListenerActivity.javaにView.OnClickListenerの変数を定義し、ボタンに設定することで、Lesson3ViewActivityに遷移出来るようにする。
-![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0301.png)  
+1. VariableListenerActivity.javaにView.OnClickListenerの変数を定義し、ボタンに設定することで、Lesson3ViewActivityに遷移出来るようにする。   ![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0400.png)  
 ```java
 package com.example.zawa.android_lesson.Lesson3;
 
@@ -85,7 +84,7 @@ public class VariableListenerActivity extends AppCompatActivity {
 ```
 
 1. res->layout->activity_main.xmlをTextで開いて、Buttonを追加
-![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0400.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0500.png)
 ```xml
 <Button
     android:layout_width="wrap_content"
@@ -99,8 +98,8 @@ public class VariableListenerActivity extends AppCompatActivity {
     android:layout_alignEnd="@+id/mv_l2_btn" />
 ```
 
-1. MainActivity.javaにボタンに設定したonClickに対応したメソッドを作成し、DirectXmlActivityに遷移出来るようにする。
-![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0500.png)  
+1. MainActivity.javaにボタンに設定したonClickに対応したメソッドを作成し、DirectXmlActivityに遷移出来るようにする。  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0600.png)  
 ```java
 import com.example.zawa.android_lesson.Lesson3.ImplementsListenerActivity;
 ```
@@ -115,8 +114,8 @@ public void mvImplementsListenerBtn(View v){
 1. 「▶︎」で実行　※エミュレータを閉じた場合は起動から
 
 1. Congratulations！  
-![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0600.png)  
 ![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0700.png)  
 ![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0800.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0900.png)  
 
 #### [Lesson3_Part5へ](Lesson3_Part5)

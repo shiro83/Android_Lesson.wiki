@@ -113,7 +113,4 @@ public void mvImplementsListenerBtn(View v){
 ![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part2/l0700.png)  
 ![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part2/l0800.png)  
 
-#### [Lesson3_Part4へ](Lesson3_Part3)
-
-AddListenerActivity
-OriginOnClickActivity
+#### [Lesson3_Part3へ](Lesson3_Part3)
