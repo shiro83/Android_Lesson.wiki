@@ -3,18 +3,18 @@
 ---
 #### 3.“OnClickListener”をimplementsして、onClickメソッドを定義する
 1. Lesson3パッケージを選択し、右クリック（副ボタン）、New->Activity->EmptyActivityで以下のActivityを作成  
-![](/wiki_image/Lesson3/Part4/l0100.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0100.png)  
 ```
 VariableListenerActivity
 ```
 
 1. res->layout->activity_variable_listener.xmlを開いて、Widgets->Buttonを選択し、画面の真ん中くらいをクリック、「Componet Tree」のButtonを選択し、「Properties」に設定する。 ※OnClickはなし
-![](/wiki_image/Lesson3/Part4/l0200.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0200.png)  
 ```plan
 id:「mv_l3_btn4」
 text:「VariableListener」
 ```  
-![](/wiki_image/Lesson3/Part4/l0300.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0300.png)  
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -38,7 +38,7 @@ text:「VariableListener」
 ```
 
 1. VariableListenerActivity.javaにView.OnClickListenerの変数を定義し、ボタンに設定することで、Lesson3ViewActivityに遷移出来るようにする。
-![](/wiki_image/Lesson3/Part4/l0301.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0301.png)  
 ```java
 package com.example.zawa.android_lesson.Lesson3;
 
@@ -85,7 +85,7 @@ public class VariableListenerActivity extends AppCompatActivity {
 ```
 
 1. res->layout->activity_main.xmlをTextで開いて、Buttonを追加
-![](/wiki_image/Lesson3/Part4/l0400.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0400.png)
 ```xml
 <Button
     android:layout_width="wrap_content"
@@ -100,7 +100,7 @@ public class VariableListenerActivity extends AppCompatActivity {
 ```
 
 1. MainActivity.javaにボタンに設定したonClickに対応したメソッドを作成し、DirectXmlActivityに遷移出来るようにする。
-![](/wiki_image/Lesson3/Part4/l0500.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0500.png)  
 ```java
 import com.example.zawa.android_lesson.Lesson3.ImplementsListenerActivity;
 ```
@@ -115,8 +115,8 @@ public void mvImplementsListenerBtn(View v){
 1. 「▶︎」で実行　※エミュレータを閉じた場合は起動から
 
 1. Congratulations！  
-![](/wiki_image/Lesson3/Part4/l0600.png)  
-![](/wiki_image/Lesson3/Part4/l0700.png)  
-![](/wiki_image/Lesson3/Part4/l0800.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0600.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0700.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part4/l0800.png)  
 
 #### [Lesson3_Part5へ](Lesson3_Part5)

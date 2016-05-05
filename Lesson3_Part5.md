@@ -3,18 +3,18 @@
 ---
 #### 3.“OnClickListener”をimplementsして、onClickメソッドを定義する
 1. Lesson3パッケージを選択し、右クリック（副ボタン）、New->Activity->EmptyActivityで以下のActivityを作成  
-![](/wiki_image/Lesson3/Part5/l0100.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part5/l0100.png)  
 ```
 MakeClassActivity
 ```
 
 1. res->layout->activity_variable_listener.xmlを開いて、Widgets->Buttonを選択し、画面の真ん中くらいをクリック、「Componet Tree」のButtonを選択し、「Properties」に設定する。 ※OnClickはなし
-![](/wiki_image/Lesson3/Part5/l0200.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part5/l0200.png)  
 ```plan
 id:「mv_l3_btn5」
 text:「MakeClass」
 ```  
-![](/wiki_image/Lesson3/Part5/l0300.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part5/l0300.png)  
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -38,7 +38,7 @@ text:「MakeClass」
 ```
 
 1. MakeClassActivity.javaにL3ViewListenerクラスを定義し、ボタンに設定することで、Lesson3ViewActivityに遷移出来るようにする。
-![](/wiki_image/Lesson3/Part5/l0400.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part5/l0400.png)  
 
 ```java
 package com.example.zawa.android_lesson.Lesson3;
@@ -87,7 +87,7 @@ public class MakeClassActivity extends AppCompatActivity {
 ```
 
 1. res->layout->activity_main.xmlをTextで開いて、Buttonを追加
-![](/wiki_image/Lesson3/Part5/l0500.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part5/l0500.png)
 ```xml
 <Button
     android:layout_width="wrap_content"
@@ -102,7 +102,7 @@ public class MakeClassActivity extends AppCompatActivity {
 ```
 
 1. MainActivity.javaにボタンに設定したonClickに対応したメソッドを作成し、MakeClassActivityに遷移出来るようにする。
-![](/wiki_image/Lesson3/Part5/l0600.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part5/l0600.png)  
 ```java
 import com.example.zawa.android_lesson.Lesson3.MakeClassActivity;
 ```
@@ -117,8 +117,8 @@ public void mvMakeClassBtn(View v){
 1. 「▶︎」で実行　※エミュレータを閉じた場合は起動から
 
 1. Congratulations！  
-![](/wiki_image/Lesson3/Part5/l0700.png)  
-![](/wiki_image/Lesson3/Part5/l0800.png)  
-![](/wiki_image/Lesson3/Part5/l0900.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part5/l0700.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part5/l0800.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part5/l0900.png)  
 
 #### [Lesson4へ](Lesson4)
