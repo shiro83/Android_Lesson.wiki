@@ -1,20 +1,20 @@
 ### いろいろなonClickイベント
 
 ---
-#### 3.“OnClickListener”をimplementsして、onClickメソッドを定義する
+#### 2.インナークラスを作る
 1. Lesson3パッケージを選択し、右クリック（副ボタン）、New->Activity->EmptyActivityで以下のActivityを作成  
-![](/wiki_image/Lesson3/Part2/l0100.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part3/l0100.png)  
 ```
-ImplementsListenerActivity
+MakeInnerActivity
 ```
 
 1. res->layout->activity_make_inner.xmlを開いて、Widgets->Buttonを選択し、画面の真ん中くらいをクリック、「Componet Tree」のButtonを選択し、「Properties」に設定する。 ※OnClickはなし
-![](/wiki_image/Lesson3/Part2/l0200.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part3/l0200.png)  
 ```plan
 id:「mv_l3_btn2」
 text:「MakeInner」
 ```  
-![](/wiki_image/Lesson3/Part2/l0300.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part3/l0300.png)  
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -38,7 +38,7 @@ text:「MakeInner」
 ```
 
 1. MakeInnerActivity.javaの`onCreate`メソッドに以下を追加し、Lesson3ViewActivityに遷移出来るようにする。
-![](/wiki_image/Lesson3/Part2/l0400.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part3/l0400.png)  
 ```java
 import android.content.Intent;
 import android.view.View;
@@ -53,7 +53,7 @@ protected void onCreate(Bundle savedInstanceState) {
     // 追加
 
     // activity_make_inner.xmlに作成したボタンをIDを元に取得する。
-    Button btn = (Button) findViewById(R.id.mv_l3_btn2);
+    Button btn = (Button) findViewById(R.id.mv_l3_btn3);
 
     // 取れなかった場合終了
     if(btn == null) {
@@ -75,7 +75,7 @@ protected void onCreate(Bundle savedInstanceState) {
 ```
 
 1. res->layout->activity_main.xmlをTextで開いて、Buttonを追加
-![](/wiki_image/Lesson3/Part2/l0500.png)
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part3/l0500.png)
 ```xml
 <Button
     android:layout_width="wrap_content"
@@ -90,7 +90,7 @@ protected void onCreate(Bundle savedInstanceState) {
 ```
 
 1. MainActivity.javaにボタンに設定したonClickに対応したメソッドを作成し、DirectXmlActivityに遷移出来るようにする。
-![](/wiki_image/Lesson3/Part2/l0600.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part3/l0600.png)  
 ```java
 import com.example.zawa.android_lesson.Lesson3.MakeInnerActivity;
 ```
@@ -105,12 +105,8 @@ public void mvMakeInnerBtn(View v){
 1. 「▶︎」で実行　※エミュレータを閉じた場合は起動から
 
 1. Congratulations！  
-![](/wiki_image/Lesson3/Part2/l0900.png)  
-![](/wiki_image/Lesson3/Part2/l1000.png)  
-![](/wiki_image/Lesson3/Part2/l1100.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part3/l0700.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part3/l0800.png)  
+![](https://raw.githubusercontent.com/wiki/shiro83/Android_Lesson/wiki_image/Lesson3/Part3/l0900.png)  
 
-#### [Lesson3_Part2へ](Lesson3_Part2)
-
-ImplementsListenerActivity
-AddListenerActivity
-OriginOnClickActivity
+#### [Lesson3_Part3へ](Lesson3_Part3)
